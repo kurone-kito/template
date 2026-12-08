@@ -20,6 +20,6 @@ Language: [🇬🇧](./CONTRIBUTING.md) | **🇯🇵** | [🇨🇳](./CONTRIBUTI
    に準拠しています。表題はユーザー目線で記述し、本文では
    「なぜ変更が必要か・どんな背景や文脈があるか・どんな変更を行ったか」
    が分かるように自然な文章で説明してください。
-   （いわゆる *Why* / *Context* / *Change* を含めてください）
+   （いわゆる _Why_ / _Context_ / _Change_ を含めてください）
    リポジトリルートに `.gitmessage` テンプレートがあります。
    詳細は [AGENTS.md](../AGENTS.md#commit-rules) を参照してください。
